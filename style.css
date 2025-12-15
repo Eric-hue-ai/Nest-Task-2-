@@ -1,0 +1,10 @@
+.selector-for-some-widget {
+  box-sizing: content-box;
+}
+
+.carousel-item img {
+  width: 100%;
+       /* change value to control visible height */
+  object-fit: cover;     /* crop to fill without distortion */
+  display: block;
+}
